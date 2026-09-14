@@ -8,7 +8,7 @@ Trabalho individual da disciplina **Projeto de Software**
 
 ## Sobre o trabalho
 
-Os storyboards que a gente desenhou em sala foram sorteados, então cada um ficou com o desenho de outra pessoa para implementar. O que eu peguei foi o da **Laura Yumi Rodrigues (RA 10735619)**.
+Os storyboards que a gente desenhou foram sorteados, então cada um ficou com o desenho de outra pessoa para implementar. O que eu peguei foi o da **Laura Yumi Rodrigues (RA 10735619)**.
 
 A história do storyboard é essa: um pedestre está andando na rua, um carro vem por trás e buzina, ele se assusta, é atropelado, fala "Ai!" e é jogado para o alto gritando "AHHH" até cair. A animação tem uns 15 segundos.
 
